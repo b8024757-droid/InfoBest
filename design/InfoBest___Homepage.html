@@ -1,0 +1,557 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfoBest — Knowledge at your fingertips.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="590cd2db381df585===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-emerald': '#4ADE80',
+        'brand-accent': '#22C55E',
+        'brand-ground': '#0B110E',
+        'brand-card': '#121E17',
+        'brand-ink': '#F0FDF4',
+        'success': '#22C55E',
+        'on-success': '#002109',
+        'error': '#DE3730',
+        'on-error': '#070707',
+        'light-primary': '#006D36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C4FFCD',
+        'light-on-primary-container': '#00210C',
+        'light-secondary': '#008A3D',
+        'light-on-secondary': '#070707',
+        'light-surface': '#F8FEF8',
+        'light-on-surface': '#0B110E',
+        'light-surface-container': '#ECF2ED',
+        'light-surface-container-high': '#DEE4DE',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#727974',
+        'light-outline-variant': '#C2C8C3',
+        'dark-primary': '#4ADE80',
+        'dark-on-primary': '#00210C',
+        'dark-primary-container': '#003919',
+        'dark-on-primary-container': '#C4FFCD',
+        'dark-secondary': '#22C55E',
+        'dark-on-secondary': '#002109',
+        'dark-surface': '#0B110E',
+        'dark-on-surface': '#F0FDF4',
+        'dark-surface-container': '#121E17',
+        'dark-surface-container-high': '#1B2B22',
+        'dark-on-surface-variant': '#A6ADA8',
+        'dark-outline': '#424844',
+        'dark-outline-variant': '#273328',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('infobest_theme');
+        if (savedTheme === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container dark:selection:bg-dark-primary-container selection:text-light-on-primary-container dark:selection:text-dark-on-primary-container">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Navigation Bar -->
+    <header class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+      <div class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="InfoBestHomepage.html" class="inline-flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary rounded-sm">
+          <!-- Distinctive Book-Inspired InfoBest Logo -->
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 5.5C4 4.67157 4.67157 4 5.5 4H11V19.5C11 19.5 8.5 18.5 5.5 18.5C4.67157 18.5 4 17.8284 4 17V5.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+              <path d="M20 5.5C20 4.67157 19.3284 4 18.5 4H13V19.5C13 19.5 15.5 18.5 18.5 18.5C19.3284 18.5 20 17.8284 20 17V5.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+              <path d="M15.5 4V10.5L17.25 9.25L19 10.5V4" fill="currentColor"></path>
+            </svg>
+          </span>
+          <span class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface leading-none" data-design-text-token="title-lg">InfoBest</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-md">
+          <a href="#categories" class="hidden sm:inline-block font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Categories</a>
+          <a href="../infobest-search-results/InfoBestSearchResults.html?q=Photosynthesis" class="hidden sm:inline-block font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Sample Article</a>
+
+          <!-- Dark & Light Mode Toggle -->
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark or light mode" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <i id="theme-icon-sun" data-lucide="sun" class="w-5 h-5 hidden dark:block" aria-hidden="true"></i>
+            <i id="theme-icon-moon" data-lucide="moon" class="w-5 h-5 block dark:hidden" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+      <!-- Hero & Central Search Section -->
+      <section class="max-w-4xl mx-auto px-gutter-md sm:px-page-margin pt-section pb-gutter-xl text-center">
+        <div class="flex flex-col items-center gap-gutter-md mb-gutter-xl">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">Knowledge at your fingertips.</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-2xl text-pretty">Search any topic to read verified encyclopedia articles and images retrieved directly from Wikipedia.</p>
+        </div>
+
+        <!-- Large Centrally Positioned Search Bar with Suggestions -->
+        <div class="max-w-2xl mx-auto relative text-left">
+          <form id="hero-search-form" data-component-id="searchbar-with-suggestions" data-component-type="searchbar" data-component-variant="with-suggestions" role="search" class="flex items-center gap-gutter-sm p-gutter-sm pl-gutter-md sm:pl-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant focus-within:border-light-primary dark:focus-within:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <i data-lucide="search" class="w-5 h-5 text-light-primary dark:text-dark-primary shrink-0" aria-hidden="true"></i>
+            <input id="hero-search-input" type="search" autocomplete="off" aria-label="Search Wikipedia" placeholder="Search any topic, person, or concept..." role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="hero-search-suggestions" class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md sm:text-body-lg text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant">
+            <button type="submit" aria-label="Submit search" class="px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-90 shrink-0">
+              <span data-design-text-token="label-lg">Explore</span>
+            </button>
+          </form>
+
+          <!-- Live Search Suggestions Dropdown -->
+          <ul id="hero-search-suggestions" role="listbox" aria-label="Search suggestions" hidden class="absolute left-0 right-0 z-20 mt-gutter-xs rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant divide-y divide-light-outline-variant dark:divide-dark-outline-variant overflow-hidden"></ul>
+        </div>
+
+        <!-- Quick Search Suggestions Row -->
+        <div class="max-w-2xl mx-auto mt-gutter-md flex flex-wrap items-center justify-center gap-gutter-sm">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Try:</span>
+          <button type="button" data-topic="Photosynthesis" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <span data-design-text-token="label-sm">Photosynthesis</span>
+          </button>
+          <button type="button" data-topic="Quantum computing" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <span data-design-text-token="label-sm">Quantum computing</span>
+          </button>
+          <button type="button" data-topic="Renaissance" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <span data-design-text-token="label-sm">Renaissance</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Search History & Popular Topics -->
+      <section class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin pb-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <!-- Search History Card -->
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <i data-lucide="history" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+                <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Recent Searches</h2>
+              </div>
+              <button id="clear-history-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                <span data-design-text-token="label-sm">Clear History</span>
+              </button>
+            </div>
+            <div id="history-list" class="flex flex-wrap items-center gap-gutter-sm"></div>
+            <p id="history-empty" hidden class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Your recent Wikipedia searches will appear here.
+            </p>
+          </div>
+
+          <!-- Popular Topics Card -->
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <i data-lucide="trending-up" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+              <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Popular Topics</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" data-topic="Solar System" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md transition-opacity duration-state-change ease-state-change hover:opacity-90">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                <span data-design-text-token="label-md">Solar System</span>
+              </button>
+              <button type="button" data-topic="Artificial intelligence" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                <span data-design-text-token="label-md">Artificial intelligence</span>
+              </button>
+              <button type="button" data-topic="DNA" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                <span data-design-text-token="label-md">DNA</span>
+              </button>
+              <button type="button" data-topic="Industrial Revolution" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                <span data-design-text-token="label-md">Industrial Revolution</span>
+              </button>
+              <button type="button" data-topic="Climate change" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                <span data-design-text-token="label-md">Climate change</span>
+              </button>
+              <button type="button" data-topic="Human brain" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="quick-topic inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                <span data-design-text-token="label-md">Human brain</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Cards Section -->
+      <section id="categories" class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin pb-section">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm mb-gutter-lg">
+          <div>
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Browse by Subject</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Select a discipline to explore curated Wikipedia topics.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <!-- Science -->
+          <a href="../infobest-search-results/InfoBestSearchResults.html?q=Natural_science" data-topic="Natural science" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card group h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <header class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                <i data-lucide="atom" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Science</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Physics, chemistry, molecular biology, and astronomy fundamentals.</p>
+            </div>
+          </a>
+
+          <!-- Technology -->
+          <a href="../infobest-search-results/InfoBestSearchResults.html?q=Information_technology" data-topic="Information technology" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card group h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <header class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                <i data-lucide="cpu" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Technology</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Computing, software engineering, telecommunications, and robotics.</p>
+            </div>
+          </a>
+
+          <!-- History -->
+          <a href="../infobest-search-results/InfoBestSearchResults.html?q=World_history" data-topic="World history" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card group h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <header class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                <i data-lucide="landmark" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">History</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Ancient civilizations, modern eras, historical figures, and revolutions.</p>
+            </div>
+          </a>
+
+          <!-- Geography -->
+          <a href="../infobest-search-results/InfoBestSearchResults.html?q=Geography" data-topic="Geography" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card group h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <header class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                <i data-lucide="globe-2" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Geography</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Continents, ecosystems, climate systems, and human settlements.</p>
+            </div>
+          </a>
+
+          <!-- Education -->
+          <a href="../infobest-search-results/InfoBestSearchResults.html?q=Education" data-topic="Education" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card group h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <header class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                <i data-lucide="graduation-cap" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Education</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Pedagogy, academic institutions, literacy, and learning sciences.</p>
+            </div>
+          </a>
+
+          <!-- Health -->
+          <a href="../infobest-search-results/InfoBestSearchResults.html?q=Public_health" data-topic="Public health" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card group h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:border-light-primary dark:hover:border-dark-primary">
+            <header class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                <i data-lucide="heart-pulse" class="w-5 h-5" aria-hidden="true"></i>
+              </span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Health</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Human anatomy, nutrition, public health, and medical research.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Footer with Wikipedia Attribution -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container">
+      <div class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">InfoBest</span>
+          <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">·</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Knowledge at your fingertips.</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center sm:text-right" data-design-text-token="body-sm">
+          Articles and images retrieved directly from <a href="https://en.wikipedia.org" target="_blank" rel="noopener noreferrer" class="text-light-primary dark:text-dark-primary hover:underline">Wikipedia</a> under CC BY-SA 4.0.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      var HISTORY_KEY = 'infobest_search_history';
+      var DEFAULT_HISTORY = ['Photosynthesis', 'Quantum computing', 'Solar System'];
+
+      function readStorage(key, fallback) {
+        try {
+          var raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function writeStorage(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
+      }
+
+      // Theme toggle
+      var themeToggle = document.getElementById('theme-toggle');
+      themeToggle.addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem('infobest_theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      });
+
+      // Search history rendering
+      var historyList = document.getElementById('history-list');
+      var historyEmpty = document.getElementById('history-empty');
+      var clearHistoryBtn = document.getElementById('clear-history-btn');
+
+      function getHistory() {
+        var items = readStorage(HISTORY_KEY, null);
+        if (items === null) {
+          writeStorage(HISTORY_KEY, DEFAULT_HISTORY);
+          return DEFAULT_HISTORY.slice();
+        }
+        return Array.isArray(items) ? items : [];
+      }
+
+      function addToHistory(query) {
+        var trimmed = (query || '').trim();
+        if (!trimmed) return;
+        var items = getHistory().filter(function (item) {
+          return item.toLowerCase() !== trimmed.toLowerCase();
+        });
+        items.unshift(trimmed);
+        writeStorage(HISTORY_KEY, items.slice(0, 8));
+      }
+
+      function navigateToResult(topic) {
+        var trimmed = (topic || '').trim();
+        if (!trimmed) return;
+        addToHistory(trimmed);
+        window.location.href = '../infobest-search-results/InfoBestSearchResults.html?q=' + encodeURIComponent(trimmed);
+      }
+
+      function renderHistory() {
+        var items = getHistory();
+        historyList.innerHTML = '';
+        if (items.length === 0) {
+          historyEmpty.hidden = false;
+          clearHistoryBtn.hidden = true;
+          return;
+        }
+        historyEmpty.hidden = true;
+        clearHistoryBtn.hidden = false;
+
+        items.forEach(function (term) {
+          var wrapper = document.createElement('span');
+          wrapper.setAttribute('data-component-id', 'chip-input');
+          wrapper.setAttribute('data-component-type', 'chip');
+          wrapper.setAttribute('data-component-variant', 'input');
+          wrapper.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md';
+
+          var linkBtn = document.createElement('button');
+          linkBtn.type = 'button';
+          linkBtn.className = 'hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change';
+          linkBtn.textContent = term;
+          linkBtn.addEventListener('click', function () {
+            navigateToResult(term);
+          });
+
+          var removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.setAttribute('aria-label', 'Remove ' + term);
+          removeBtn.className = 'text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface';
+          removeBtn.innerHTML = '&times;';
+          removeBtn.addEventListener('click', function () {
+            var updated = getHistory().filter(function (i) { return i !== term; });
+            writeStorage(HISTORY_KEY, updated);
+            renderHistory();
+          });
+
+          wrapper.appendChild(linkBtn);
+          wrapper.appendChild(removeBtn);
+          historyList.appendChild(wrapper);
+        });
+      }
+
+      clearHistoryBtn.addEventListener('click', function () {
+        writeStorage(HISTORY_KEY, []);
+        renderHistory();
+      });
+
+      renderHistory();
+
+      // Quick topic buttons & category cards
+      document.querySelectorAll('.quick-topic').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          navigateToResult(btn.getAttribute('data-topic'));
+        });
+      });
+
+      document.querySelectorAll('.category-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          addToHistory(card.getAttribute('data-topic'));
+        });
+      });
+
+      // Live Wikipedia OpenSearch suggestions
+      var searchForm = document.getElementById('hero-search-form');
+      var searchInput = document.getElementById('hero-search-input');
+      var suggestionsBox = document.getElementById('hero-search-suggestions');
+      var debounceTimer = null;
+
+      function hideSuggestions() {
+        suggestionsBox.hidden = true;
+        searchInput.setAttribute('aria-expanded', 'false');
+      }
+
+      function renderSuggestions(titles) {
+        suggestionsBox.innerHTML = '';
+        if (!titles || titles.length === 0) {
+          hideSuggestions();
+          return;
+        }
+        titles.slice(0, 6).forEach(function (title) {
+          var li = document.createElement('li');
+          li.setAttribute('role', 'option');
+          li.className = 'px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high cursor-pointer transition-colors duration-state-change ease-state-change';
+          li.innerHTML = '<span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface"></span><span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Wikipedia</span>';
+          li.querySelector('span').textContent = title;
+          li.addEventListener('click', function () {
+            navigateToResult(title);
+          });
+          suggestionsBox.appendChild(li);
+        });
+        suggestionsBox.hidden = false;
+        searchInput.setAttribute('aria-expanded', 'true');
+      }
+
+      searchInput.addEventListener('input', function () {
+        var q = searchInput.value.trim();
+        clearTimeout(debounceTimer);
+        if (q.length < 2) {
+          hideSuggestions();
+          return;
+        }
+        debounceTimer = setTimeout(function () {
+          fetch('https://en.wikipedia.org/w/api.php?action=opensearch&format=json&origin=*&limit=6&search=' + encodeURIComponent(q))
+            .then(function (res) { return res.json(); })
+            .then(function (data) {
+              if (Array.isArray(data) && Array.isArray(data[1])) {
+                renderSuggestions(data[1]);
+              }
+            })
+            .catch(function () {
+              hideSuggestions();
+            });
+        }, 220);
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!searchForm.contains(e.target) && !suggestionsBox.contains(e.target)) {
+          hideSuggestions();
+        }
+      });
+
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        navigateToResult(searchInput.value);
+      });
+    });
+  </script>
+
+
+</body></html>

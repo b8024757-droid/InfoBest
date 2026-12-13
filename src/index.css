@@ -1,0 +1,211 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --theme-brand: #22C55E;
+  --theme-primary: #006D36;
+  --theme-on-primary: #FFFFFF;
+  --theme-primary-container: #C4FFCD;
+  --theme-on-primary-container: #00210C;
+  --theme-secondary: #008A3D;
+  --theme-surface: #F8FEF8;
+  --theme-on-surface: #0B110E;
+  --theme-surface-container: #ECF2ED;
+  --theme-surface-container-high: #DEE4DE;
+  --theme-on-surface-variant: #424844;
+  --theme-outline: #727974;
+  --theme-outline-variant: #C2C8C3;
+}
+
+.dark {
+  --theme-brand: #22C55E;
+  --theme-primary: #4ADE80;
+  --theme-on-primary: #00210C;
+  --theme-primary-container: #003919;
+  --theme-on-primary-container: #C4FFCD;
+  --theme-secondary: #22C55E;
+  --theme-surface: #0B110E;
+  --theme-on-surface: #F0FDF4;
+  --theme-surface-container: #121E17;
+  --theme-surface-container-high: #1B2B22;
+  --theme-on-surface-variant: #A6ADA8;
+  --theme-outline: #424844;
+  --theme-outline-variant: #273328;
+}
+
+@theme inline {
+  --color-brand-accent: var(--theme-brand);
+  --color-success: #22C55E;
+  --color-on-success: #002109;
+  --color-error: #DE3730;
+  --color-on-error: #070707;
+
+  --color-light-primary: var(--theme-primary);
+  --color-light-on-primary: var(--theme-on-primary);
+  --color-light-primary-container: var(--theme-primary-container);
+  --color-light-on-primary-container: var(--theme-on-primary-container);
+  --color-light-secondary: var(--theme-secondary);
+  --color-light-on-secondary: #070707;
+  --color-light-surface: var(--theme-surface);
+  --color-light-on-surface: var(--theme-on-surface);
+  --color-light-surface-container: var(--theme-surface-container);
+  --color-light-surface-container-high: var(--theme-surface-container-high);
+  --color-light-on-surface-variant: var(--theme-on-surface-variant);
+  --color-light-outline: var(--theme-outline);
+  --color-light-outline-variant: var(--theme-outline-variant);
+
+  --color-dark-primary: var(--theme-primary);
+  --color-dark-on-primary: var(--theme-on-primary);
+  --color-dark-primary-container: var(--theme-primary-container);
+  --color-dark-on-primary-container: var(--theme-on-primary-container);
+  --color-dark-secondary: var(--theme-secondary);
+  --color-dark-on-secondary: #002109;
+  --color-dark-surface: var(--theme-surface);
+  --color-dark-on-surface: var(--theme-on-surface);
+  --color-dark-surface-container: var(--theme-surface-container);
+  --color-dark-surface-container-high: var(--theme-surface-container-high);
+  --color-dark-on-surface-variant: var(--theme-on-surface-variant);
+  --color-dark-outline: var(--theme-outline);
+  --color-dark-outline-variant: var(--theme-outline-variant);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 56px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.35px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.2px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 20px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 17px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 13px;
+  --text-label-md--line-height: 18px;
+  --text-label-md--letter-spacing: 0.1px;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 500;
+}
+
+body,
+header,
+main,
+footer,
+section,
+article,
+aside,
+form,
+figure,
+figcaption,
+button,
+a,
+input,
+svg,
+span,
+h1,
+h2,
+h3 {
+  transition-property: background-color, border-color, color, fill, stroke, opacity;
+  transition-duration: 500ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0b110e !important;
+  }
+
+  header,
+  aside,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}

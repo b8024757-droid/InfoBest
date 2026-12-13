@@ -1,0 +1,8 @@
+{
+  "name": "InfoBest",
+  "description": "Knowledge at your fingertips. Search any topic to read verified encyclopedia articles and images retrieved directly from Wikipedia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

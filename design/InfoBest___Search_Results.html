@@ -1,0 +1,617 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photosynthesis — InfoBest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="590cd2db381df585===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-emerald': '#4ADE80',
+        'brand-accent': '#22C55E',
+        'brand-ground': '#0B110E',
+        'brand-card': '#121E17',
+        'brand-ink': '#F0FDF4',
+        'success': '#22C55E',
+        'on-success': '#002109',
+        'error': '#DE3730',
+        'on-error': '#070707',
+        'light-primary': '#006D36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C4FFCD',
+        'light-on-primary-container': '#00210C',
+        'light-secondary': '#008A3D',
+        'light-on-secondary': '#070707',
+        'light-surface': '#F8FEF8',
+        'light-on-surface': '#0B110E',
+        'light-surface-container': '#ECF2ED',
+        'light-surface-container-high': '#DEE4DE',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#727974',
+        'light-outline-variant': '#C2C8C3',
+        'dark-primary': '#4ADE80',
+        'dark-on-primary': '#00210C',
+        'dark-primary-container': '#003919',
+        'dark-on-primary-container': '#C4FFCD',
+        'dark-secondary': '#22C55E',
+        'dark-on-secondary': '#002109',
+        'dark-surface': '#0B110E',
+        'dark-on-surface': '#F0FDF4',
+        'dark-surface-container': '#121E17',
+        'dark-surface-container-high': '#1B2B22',
+        'dark-on-surface-variant': '#A6ADA8',
+        'dark-outline': '#424844',
+        'dark-outline-variant': '#273328',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('infobest_theme');
+        if (savedTheme === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container dark:selection:bg-dark-primary-container selection:text-light-on-primary-container dark:selection:text-dark-on-primary-container">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Navigation Bar (Shared Shell + Additional Search Bar) -->
+    <header class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+      <div class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="../infobest-homepage/InfoBestHomepage.html" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary rounded-sm shrink-0">
+          <!-- Distinctive Book-Inspired InfoBest Logo -->
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 5.5C4 4.67157 4.67157 4 5.5 4H11V19.5C11 19.5 8.5 18.5 5.5 18.5C4.67157 18.5 4 17.8284 4 17V5.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+              <path d="M20 5.5C20 4.67157 19.3284 4 18.5 4H13V19.5C13 19.5 15.5 18.5 18.5 18.5C19.3284 18.5 20 17.8284 20 17V5.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+              <path d="M15.5 4V10.5L17.25 9.25L19 10.5V4" fill="currentColor"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">InfoBest</span>
+        </a>
+
+        <!-- Search Bar for Additional Searches -->
+        <form id="results-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="order-3 sm:order-2 w-full sm:w-auto sm:flex-1 sm:max-w-md flex items-center gap-gutter-sm p-gutter-xs pl-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant focus-within:border-light-primary dark:focus-within:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <i data-lucide="search" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" aria-hidden="true"></i>
+          <input id="results-search-input" type="search" aria-label="Search Wikipedia topics" placeholder="Search another topic..." value="Photosynthesis" class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant">
+          <button type="submit" aria-label="Submit search" class="px-gutter-md py-gutter-xs rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md transition-opacity duration-state-change ease-state-change hover:opacity-90 shrink-0">
+            <span data-design-text-token="label-md">Search</span>
+          </button>
+        </form>
+
+        <nav aria-label="Results navigation" class="order-2 sm:order-3 flex items-center gap-gutter-sm shrink-0">
+          <a href="../infobest-homepage/InfoBestHomepage.html" class="hidden md:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+
+          <!-- Dark & Light Mode Toggle -->
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark or light mode" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+            <i data-lucide="sun" class="w-5 h-5 hidden dark:block" aria-hidden="true"></i>
+            <i data-lucide="moon" class="w-5 h-5 block dark:hidden" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Results Area -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md sm:px-page-margin py-gutter-xl">
+      <!-- Loading State -->
+      <div id="loading-state" hidden class="p-gutter-xl rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col items-center justify-center gap-gutter-md text-center py-section">
+        <i data-lucide="loader-2" class="w-8 h-8 text-light-primary dark:text-dark-primary animate-spin" aria-hidden="true"></i>
+        <p class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Retrieving article from Wikipedia...</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Fetching verified content and imagery.</p>
+      </div>
+
+      <!-- Empty / Error State -->
+      <div id="error-state" hidden class="p-gutter-xl rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col items-center justify-center gap-gutter-md text-center py-section">
+        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+          <i data-lucide="file-search" class="w-6 h-6" aria-hidden="true"></i>
+        </span>
+        <h2 id="error-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">No matching Wikipedia article found</h2>
+        <p id="error-message" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md" data-design-text-token="body-md">
+          Check the spelling or try a broader encyclopedia term.
+        </p>
+        <a href="../infobest-homepage/InfoBestHomepage.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Return to Homepage</span>
+        </a>
+      </div>
+
+      <!-- Article Content Grid -->
+      <div id="article-layout" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Main Article Column (8 cols) -->
+        <article class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <!-- Article Title & Source Attribution -->
+          <header class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+                <i data-lucide="book-open" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                <span>Wikipedia Article</span>
+              </span>
+              <span id="article-subtitle" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Biochemical process used by plants and other organisms
+              </span>
+            </div>
+
+            <h1 id="article-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Photosynthesis</h1>
+          </header>
+
+          <!-- Functional Action Toolbar -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm p-gutter-sm rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button id="btn-copy" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+                <i data-lucide="copy" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+                <span id="btn-copy-label" data-design-text-token="label-md">Copy Content</span>
+              </button>
+
+              <button id="btn-share" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+                <i data-lucide="share-2" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+                <span id="btn-share-label" data-design-text-token="label-md">Share</span>
+              </button>
+
+              <button id="btn-listen" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+                <i data-lucide="volume-2" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+                <span id="btn-listen-label" data-design-text-token="label-md">Listen</span>
+              </button>
+
+              <button id="btn-print" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+                <i data-lucide="printer" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+                <span id="btn-print-label" data-design-text-token="label-md">Print</span>
+              </button>
+            </div>
+
+            <!-- Explore More Button (Opens Original Wikipedia Article) -->
+            <a id="btn-explore-more" href="https://en.wikipedia.org/wiki/Photosynthesis" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md transition-opacity duration-state-change ease-state-change hover:opacity-90">
+              <span data-design-text-token="label-md">Explore More</span>
+              <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <!-- Original Article Image -->
+          <figure id="article-figure" class="rounded-lg overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container">
+            <img id="article-image" src="https://lh3.googleusercontent.com/aida/ALJJyrBdk8qBHOgmI5800itRNZ4JI4g09aOokmT7X3bzS1rfSol6rzAXt2VrT59QKEhQ7bufrhRtEy_xMBMd5uj534hvlDkYbdVh2ODVU51vZGyPGH6cIsFsIoG45MwyNZLWuoGTDtVmFXMY2FxkwiHTA9dflrPqhURFQrdRH1rCPt2owXHcDEH8jFkCkiWTYWrqOc_HYGm9kdV33x-vsvp316bls60BGyVpd1KhpUhz5klca4i5A3FiapOYby3feYw" alt="Green leaf illustrating photosynthesis" class="w-full h-72 sm:h-80 object-cover" data-stitch-original-src="806d72ab80df69a3===../../images/photosynthesis_leaf.jpg">
+            <figcaption id="article-caption" class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant border-t border-light-outline-variant dark:border-dark-outline-variant" data-design-text-token="body-sm">
+              Original topic imagery retrieved via Wikipedia.
+            </figcaption>
+          </figure>
+
+          <!-- Well-Organized Article Content -->
+          <div id="article-body" class="flex flex-col gap-gutter-lg max-w-prose">
+            <section class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Overview</h2>
+              <p class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty" data-design-text-token="body-lg">
+                Photosynthesis is a system of biological processes by which photosynthetic organisms, such as most plants, algae, and cyanobacteria, convert light energy, typically from sunlight, into the chemical energy necessary to fuel their metabolism.
+              </p>
+              <p class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty" data-design-text-token="body-lg">
+                Photosynthesis usually refers to oxygenic photosynthesis, a process that produces oxygen. Photosynthetic organisms store the chemical energy so produced within intracellular organic compounds (compounds containing carbon) like sugars, glycogen, cellulose and starches.
+              </p>
+            </section>
+
+            <section class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Light-Dependent Reactions &amp; Calvin Cycle</h2>
+              <p class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty" data-design-text-token="body-lg">
+                In plants, algae, and cyanobacteria, photosynthesis uses carbon dioxide and water, releasing oxygen as a waste product. In the light-dependent reactions, one molecule of the pigment chlorophyll absorbs one photon and loses one electron, generating ATP and NADPH.
+              </p>
+              <p class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty" data-design-text-token="body-lg">
+                In the subsequent light-independent reactions (the Calvin cycle), the enzyme RuBisCO captures carbon dioxide from the atmosphere and uses the newly formed NADPH and ATP to synthesize three-carbon sugars, which are later combined to form sucrose and starch.
+              </p>
+            </section>
+
+            <section class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Ecological Significance</h2>
+              <p class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty" data-design-text-token="body-lg">
+                Photosynthesis is largely responsible for producing and maintaining the oxygen content of the Earth&#39;s atmosphere, and it supplies most of the biological energy necessary for complex life on Earth.
+              </p>
+            </section>
+          </div>
+
+          <!-- Helpful / Not Helpful Feedback Bar -->
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Was this article helpful?</span>
+              <span id="feedback-status" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Your feedback is saved locally in this browser.</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button id="btn-helpful" type="button" aria-pressed="false" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                <i data-lucide="thumbs-up" class="w-4 h-4 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+                <span data-design-text-token="label-md">Helpful</span>
+              </button>
+              <button id="btn-not-helpful" type="button" aria-pressed="false" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                <i data-lucide="thumbs-down" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true"></i>
+                <span data-design-text-token="label-md">Not Helpful</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sidebar Column (4 cols) -->
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+          <!-- Related Topics Card -->
+          <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Related Topics</h2>
+              <i data-lucide="compass" class="w-5 h-5 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+            </header>
+            <div id="related-topics-list" class="flex flex-wrap gap-gutter-sm">
+              <button type="button" data-topic="Chlorophyll" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="related-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Chlorophyll</span>
+              </button>
+              <button type="button" data-topic="Calvin cycle" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="related-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Calvin cycle</span>
+              </button>
+              <button type="button" data-topic="Chloroplast" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="related-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Chloroplast</span>
+              </button>
+              <button type="button" data-topic="Cellular respiration" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="related-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Cellular respiration</span>
+              </button>
+              <button type="button" data-topic="Carbon fixation" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="related-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Carbon fixation</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Relevant PDF Resources Card -->
+          <section data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">PDF Study Resources</h2>
+              <i data-lucide="file-text" class="w-5 h-5 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Open educational PDFs and academic references from reliable sources.
+            </p>
+            <ul id="pdf-resources-list" class="flex flex-col gap-gutter-sm">
+              <li>
+                <a href="https://openstax.org/details/books/biology-2e" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                  <span class="flex flex-col">
+                    <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">OpenStax Biology 2e</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Chapter 8: Photosynthesis (PDF)</span>
+                  </span>
+                  <i data-lucide="external-link" class="w-4 h-4 text-light-primary dark:text-dark-primary shrink-0" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://ocw.mit.edu" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                  <span class="flex flex-col">
+                    <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">MIT OpenCourseWare</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Biochemistry Lecture Notes (PDF)</span>
+                  </span>
+                  <i data-lucide="external-link" class="w-4 h-4 text-light-primary dark:text-dark-primary shrink-0" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Source Attribution Card -->
+          <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Source Attribution</h2>
+              <i data-lucide="shield-check" class="w-5 h-5 text-light-primary dark:text-dark-primary" aria-hidden="true"></i>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Text and media are fetched directly from the official Wikipedia REST &amp; Action APIs without AI modification.
+            </p>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Clean Footer with Wikipedia Attribution -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container">
+      <div class="max-w-6xl mx-auto px-gutter-md sm:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">InfoBest</span>
+          <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">·</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Knowledge at your fingertips.</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center sm:text-right" data-design-text-token="body-sm">
+          Articles and images retrieved directly from <a href="https://en.wikipedia.org" target="_blank" rel="noopener noreferrer" class="text-light-primary dark:text-dark-primary hover:underline">Wikipedia</a> under CC BY-SA 4.0.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      var FEEDBACK_KEY = 'infobest_article_feedback';
+      var HISTORY_KEY = 'infobest_search_history';
+      var currentArticleTitle = 'Photosynthesis';
+      var currentArticleUrl = 'https://en.wikipedia.org/wiki/Photosynthesis';
+      var isSpeaking = false;
+
+      function readStorage(key, fallback) {
+        try {
+          var raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function writeStorage(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
+      }
+
+      function addToHistory(query) {
+        var trimmed = (query || '').trim();
+        if (!trimmed) return;
+        var items = readStorage(HISTORY_KEY, []);
+        if (!Array.isArray(items)) items = [];
+        items = items.filter(function (item) {
+          return item.toLowerCase() !== trimmed.toLowerCase();
+        });
+        items.unshift(trimmed);
+        writeStorage(HISTORY_KEY, items.slice(0, 8));
+      }
+
+      // Theme Toggle
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem('infobest_theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      });
+
+      // Feedback Persistence
+      var btnHelpful = document.getElementById('btn-helpful');
+      var btnNotHelpful = document.getElementById('btn-not-helpful');
+      var feedbackStatus = document.getElementById('feedback-status');
+
+      function applyFeedbackUI(vote) {
+        btnHelpful.setAttribute('aria-pressed', vote === 'helpful' ? 'true' : 'false');
+        btnNotHelpful.setAttribute('aria-pressed', vote === 'not_helpful' ? 'true' : 'false');
+        if (vote === 'helpful') {
+          feedbackStatus.textContent = 'Marked as helpful. Thank you for your feedback.';
+        } else if (vote === 'not_helpful') {
+          feedbackStatus.textContent = 'Marked as not helpful. Try exploring related topics.';
+        } else {
+          feedbackStatus.textContent = 'Your feedback is saved locally in this browser.';
+        }
+      }
+
+      function loadFeedbackForTitle(title) {
+        var map = readStorage(FEEDBACK_KEY, {});
+        applyFeedbackUI(map[title] || null);
+      }
+
+      function saveFeedback(vote) {
+        var map = readStorage(FEEDBACK_KEY, {});
+        map[currentArticleTitle] = vote;
+        writeStorage(FEEDBACK_KEY, map);
+        applyFeedbackUI(vote);
+      }
+
+      btnHelpful.addEventListener('click', function () { saveFeedback('helpful'); });
+      btnNotHelpful.addEventListener('click', function () { saveFeedback('not_helpful'); });
+
+      // Action Buttons: Copy, Share, Listen, Print
+      document.getElementById('btn-copy').addEventListener('click', function () {
+        var label = document.getElementById('btn-copy-label');
+        var text = currentArticleTitle + '\n\n' + document.getElementById('article-body').innerText + '\n\nSource: ' + currentArticleUrl;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            label.textContent = 'Copied';
+            setTimeout(function () { label.textContent = 'Copy Content'; }, 1800);
+          }).catch(function () {});
+        }
+      });
+
+      document.getElementById('btn-share').addEventListener('click', function () {
+        var label = document.getElementById('btn-share-label');
+        if (navigator.share) {
+          navigator.share({ title: currentArticleTitle + ' — InfoBest', url: currentArticleUrl }).catch(function () {});
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(currentArticleUrl).then(function () {
+            label.textContent = 'Link Copied';
+            setTimeout(function () { label.textContent = 'Share'; }, 1800);
+          }).catch(function () {});
+        }
+      });
+
+      document.getElementById('btn-listen').addEventListener('click', function () {
+        var label = document.getElementById('btn-listen-label');
+        if (!('speechSynthesis' in window)) return;
+        if (isSpeaking) {
+          window.speechSynthesis.cancel();
+          isSpeaking = false;
+          label.textContent = 'Listen';
+          return;
+        }
+        var utterance = new SpeechSynthesisUtterance(currentArticleTitle + '. ' + document.getElementById('article-body').innerText);
+        utterance.onend = function () {
+          isSpeaking = false;
+          label.textContent = 'Listen';
+        };
+        isSpeaking = true;
+        label.textContent = 'Stop Audio';
+        window.speechSynthesis.speak(utterance);
+      });
+
+      document.getElementById('btn-print').addEventListener('click', function () {
+        var label = document.getElementById('btn-print-label');
+        label.textContent = 'Print Ready';
+        setTimeout(function () { label.textContent = 'Print'; }, 1800);
+      });
+
+      // Live Wikipedia Fetch
+      var loadingState = document.getElementById('loading-state');
+      var errorState = document.getElementById('error-state');
+      var articleLayout = document.getElementById('article-layout');
+
+      function fetchWikipediaArticle(query) {
+        var term = (query || '').trim();
+        if (!term) return;
+
+        if ('speechSynthesis' in window && isSpeaking) {
+          window.speechSynthesis.cancel();
+          isSpeaking = false;
+          document.getElementById('btn-listen-label').textContent = 'Listen';
+        }
+
+        addToHistory(term);
+        loadingState.hidden = false;
+        errorState.hidden = true;
+        articleLayout.hidden = true;
+
+        var summaryUrl = 'https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(term.replace(/\s+/g, '_'));
+
+        fetch(summaryUrl)
+          .then(function (res) {
+            if (!res.ok) throw new Error('Not found');
+            return res.json();
+          })
+          .then(function (data) {
+            currentArticleTitle = data.title || term;
+            currentArticleUrl = (data.content_urls && data.content_urls.desktop && data.content_urls.desktop.page) || ('https://en.wikipedia.org/wiki/' + encodeURIComponent(currentArticleTitle));
+
+            document.title = currentArticleTitle + ' — InfoBest';
+            document.getElementById('article-title').textContent = currentArticleTitle;
+            document.getElementById('article-subtitle').textContent = data.description || 'Retrieved directly from Wikipedia';
+            document.getElementById('btn-explore-more').href = currentArticleUrl;
+
+            var figure = document.getElementById('article-figure');
+            var img = document.getElementById('article-image');
+            if (data.originalimage && data.originalimage.source) {
+              img.src = data.originalimage.source;
+              img.alt = currentArticleTitle;
+              figure.hidden = false;
+            } else if (data.thumbnail && data.thumbnail.source) {
+              img.src = data.thumbnail.source;
+              img.alt = currentArticleTitle;
+              figure.hidden = false;
+            } else {
+              figure.hidden = true;
+            }
+
+            var bodyEl = document.getElementById('article-body');
+            bodyEl.innerHTML = '';
+            var section = document.createElement('section');
+            section.className = 'flex flex-col gap-gutter-sm';
+            var h2 = document.createElement('h2');
+            h2.className = 'font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface';
+            h2.textContent = 'Overview';
+            var p = document.createElement('p');
+            p.className = 'font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty';
+            p.textContent = data.extract || 'No summary text available.';
+            section.appendChild(h2);
+            section.appendChild(p);
+            bodyEl.appendChild(section);
+
+            loadFeedbackForTitle(currentArticleTitle);
+            loadingState.hidden = true;
+            articleLayout.hidden = false;
+          })
+          .catch(function () {
+            loadingState.hidden = true;
+            errorState.hidden = false;
+          });
+      }
+
+      // Search form & related chips
+      var resultsSearchForm = document.getElementById('results-search-form');
+      var resultsSearchInput = document.getElementById('results-search-input');
+
+      resultsSearchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        fetchWikipediaArticle(resultsSearchInput.value);
+      });
+
+      document.querySelectorAll('.related-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var topic = chip.getAttribute('data-topic');
+          resultsSearchInput.value = topic;
+          fetchWikipediaArticle(topic);
+        });
+      });
+
+      // Check URL ?q= parameter
+      var params = new URLSearchParams(window.location.search);
+      var initialQuery = params.get('q');
+      if (initialQuery && initialQuery.toLowerCase() !== 'photosynthesis') {
+        resultsSearchInput.value = initialQuery;
+        fetchWikipediaArticle(initialQuery);
+      } else {
+        loadFeedbackForTitle(currentArticleTitle);
+      }
+    });
+  </script>
+
+
+</body></html>
