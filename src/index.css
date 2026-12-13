@@ -83,6 +83,7 @@
 
   --font-display: "Space Grotesk", sans-serif;
   --font-headline: "Space Grotesk", sans-serif;
+  --font-editorial: "Lora", Georgia, serif;
   --font-title: "Plus Jakarta Sans", sans-serif;
   --font-body: "Plus Jakarta Sans", sans-serif;
   --font-label: "Plus Jakarta Sans", sans-serif;
@@ -175,10 +176,74 @@ svg,
 span,
 h1,
 h2,
-h3 {
+h3,
+p,
+blockquote,
+li {
   transition-property: background-color, border-color, color, fill, stroke, opacity;
   transition-duration: 500ms;
   transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.article-editorial {
+  font-family: var(--font-editorial);
+  max-width: 75ch;
+}
+
+.article-editorial p,
+.article-editorial ul,
+.article-editorial ol,
+.article-editorial li,
+.article-editorial blockquote {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.article-editorial p + p,
+.article-editorial ul + p,
+.article-editorial ol + p,
+.article-editorial p + ul,
+.article-editorial p + ol,
+.article-editorial blockquote + p,
+.article-editorial p + blockquote {
+  margin-top: 20px;
+}
+
+.article-editorial ul,
+.article-editorial ol {
+  padding-left: 1.5rem;
+}
+
+.article-editorial ul {
+  list-style-type: disc;
+}
+
+.article-editorial ol {
+  list-style-type: decimal;
+}
+
+.article-editorial li + li {
+  margin-top: 8px;
+}
+
+.article-editorial blockquote {
+  font-style: italic;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--theme-outline-variant);
+  border-bottom: 1px solid var(--theme-outline-variant);
+  color: var(--theme-on-surface-variant);
+}
+
+@media (min-width: 768px) {
+  .article-editorial p,
+  .article-editorial ul,
+  .article-editorial ol,
+  .article-editorial li,
+  .article-editorial blockquote {
+    font-size: 18px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

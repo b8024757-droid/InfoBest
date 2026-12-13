@@ -585,7 +585,7 @@ export function SearchResultsView({
                   </span>
                 </div>
 
-                <h1 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                <h1 className="font-editorial font-bold text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
                   {article.title}
                 </h1>
               </header>
@@ -767,19 +767,19 @@ export function SearchResultsView({
                 </figure>
               )}
 
-              <div className="flex flex-col gap-gutter-lg max-w-prose">
+              <div className="article-editorial flex flex-col gap-gutter-lg max-w-[75ch]">
                 {article.sections.map((section) => (
                   <section
                     key={section.title}
-                    className="flex flex-col gap-gutter-sm"
+                    className="flex flex-col"
                   >
-                    <h2 className="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
+                    <h2 className="font-editorial font-semibold text-headline-md text-light-on-surface dark:text-dark-on-surface mb-3">
                       {section.title}
                     </h2>
                     {section.paragraphs.map((paragraph, index) => (
                       <p
                         key={index}
-                        className="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty"
+                        className="text-light-on-surface dark:text-dark-on-surface text-pretty"
                       >
                         {paragraph}
                       </p>
